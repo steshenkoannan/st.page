@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Вебвізитка Стешенко Анастасії Романівни, учениці 11-Д класу.">
+<title>Анастасія Стешенко | Вебвізитка</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--bg:#fff0fa;--surface:#fff;--text:#4b2058;--muted:#936d9e;--pink:#ff36b7;--purple:#a33cff;--border:#f4c5ed;--soft:#ffe0f6;--shadow:rgba(213,57,191,.15)}
+body{font-family:'Comfortaa',sans-serif;background:var(--bg);color:var(--text);transition:background .5s,color .5s}
+body.night{--bg:#10091e;--surface:#21112f;--text:#ffe6fc;--muted:#c29acb;--pink:#ff32c8;--purple:#a855ff;--border:#55236b;--soft:#351443;--shadow:rgba(255,30,205,.18)}
+.page{max-width:1200px;margin:auto;padding:0 45px}
+.navbar{min-height:85px;display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--border)}
+.logo{font-family:'Unbounded',sans-serif;font-size:24px;font-weight:700;color:var(--pink);text-shadow:0 0 15px var(--pink)}
+.nav-text{font-size:10px;letter-spacing:3px;color:var(--muted)}
+.theme-switch{display:flex;gap:8px;padding:5px;background:var(--surface);border:1px solid var(--border);border-radius:30px}
+.theme-btn{border:0;cursor:pointer;padding:10px 15px;border-radius:25px;background:transparent;color:var(--muted);font-family:inherit;font-size:11px;font-weight:700;transition:.3s}
+.theme-btn.active{background:linear-gradient(120deg,var(--pink),var(--purple));color:white;box-shadow:0 0 15px var(--shadow)}
+.hero{min-height:570px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
+.hello,.small-title{color:var(--pink);letter-spacing:3px;font-size:11px;font-weight:700}
+h1{font-family:'Unbounded',sans-serif;font-size:clamp(45px,6vw,76px);line-height:1.2;margin:22px 0;letter-spacing:-3px}
+h1 span{background:linear-gradient(90deg,var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 12px var(--shadow))}
+.intro h3{font-size:14px;color:var(--muted);margin-bottom:20px}
+.description{color:var(--muted);max-width:430px;line-height:2;font-size:14px;margin-bottom:30px}
+.button{display:inline-block;text-decoration:none;background:linear-gradient(120deg,var(--pink),var(--purple));color:white;padding:16px 28px;border-radius:35px;font-size:12px;font-weight:700;box-shadow:0 0 22px var(--shadow);transition:.3s}
+.button:hover{transform:translateY(-5px);box-shadow:0 0 30px var(--pink)}
+.hero-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:390px}
+.circle{width:300px;height:300px;border-radius:50%;background:linear-gradient(140deg,var(--pink),var(--purple));box-shadow:0 0 35px var(--pink),0 0 80px var(--shadow);display:flex;justify-content:center;align-items:center;position:relative}
+.initials{font-family:'Unbounded',sans-serif;font-size:150px;color:white;text-shadow:0 0 25px white}
+.circle span{position:absolute;top:25px;right:40px;color:white;font-size:35px}
+.floating{position:absolute;background:var(--surface);box-shadow:0 0 20px var(--pink);border-radius:50%;display:grid;place-items:center;color:var(--pink)}
+.f1{width:65px;height:65px;font-size:35px;top:25px;right:35px}
+.f2{width:75px;height:75px;font-size:38px;bottom:50px;left:15px}
+.f3{width:45px;height:45px;font-size:25px;top:100px;left:20px}
+.art-caption{position:absolute;bottom:5px;font-size:11px;letter-spacing:3px;color:var(--muted)}
+.section{padding:90px 0;text-align:center}
+.section h2{font-family:'Unbounded',sans-serif;font-size:clamp(25px,4vw,36px);margin:20px 0}
+.section h2 span{color:var(--pink);text-shadow:0 0 15px var(--pink)}
+.section-text{max-width:570px;margin:0 auto 40px;color:var(--muted);font-size:13px;line-height:2}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--border);padding:35px 25px;border-radius:24px;transition:.35s;box-shadow:0 8px 30px var(--shadow)}
+.card:hover{transform:translateY(-9px);border-color:var(--pink);box-shadow:0 0 25px var(--shadow)}
+.emoji{font-size:42px;margin-bottom:18px}
+.card h3{font-family:'Unbounded',sans-serif;font-size:15px;margin-bottom:15px;color:var(--pink)}
+.card p{color:var(--muted);font-size:12px;line-height:1.9}
+.learning{background:var(--soft);border:1px solid var(--border);border-radius:35px;padding:75px 35px}
+.sites{max-width:700px;margin:auto;display:flex;flex-direction:column;gap:15px}
+.site{display:flex;align-items:center;gap:20px;padding:20px;text-align:left;text-decoration:none;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:18px;transition:.3s}
+.site:hover{transform:translateX(8px);border-color:var(--pink);box-shadow:0 0 20px var(--shadow)}
+.site-icon{width:55px;height:55px;background:var(--soft);border-radius:15px;display:grid;place-items:center;font-size:27px;color:var(--pink);flex-shrink:0}
+.site h3{font-family:'Unbounded',sans-serif;font-size:13px;margin-bottom:8px}
+.site p{color:var(--muted);font-size:11px}
+.arrow{margin-left:auto;font-size:23px;color:var(--pink)}
+.quote{text-align:center;padding:90px 20px}
+.quote>span{font-family:Georgia,serif;font-size:75px;color:var(--pink);text-shadow:0 0 20px var(--pink)}
+.quote h2{font-family:'Unbounded',sans-serif;font-size:clamp(18px,3vw,27px);color:var(--purple);margin-bottom:20px}
+.quote p{font-size:12px;color:var(--muted);line-height:1.8}
+footer{text-align:center;border-top:1px solid var(--border);padding:35px 10px;color:var(--muted);font-size:11px;line-height:2.3}
+footer .logo{margin-bottom:10px}
+.copyright{font-size:9px}
+@media(max-width:700px){
+.page{padding:0 18px}.nav-text{display:none}.navbar{flex-wrap:wrap;padding:15px 0}
+.theme-btn{padding:9px 11px}.hero{grid-template-columns:1fr;padding:65px 0 20px;text-align:center}
+.description{margin-left:auto;margin-right:auto}.hero-art{min-height:340px}
+.circle{width:240px;height:240px}.initials{font-size:120px}
+.cards{grid-template-columns:1fr}.section{padding:65px 0}.learning{padding:55px 15px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="navbar">
+  <div class="logo">A.S. ✦</div>
+  <span class="nav-text">MY PERSONAL SPACE</span>
+  <div class="theme-switch" aria-label="Перемкнути тему">
+    <button id="dayBtn" class="theme-btn active" type="button" aria-pressed="true">☀ DAY</button>
+    <button id="nightBtn" class="theme-btn" type="button" aria-pressed="false">☾ NIGHT</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="intro">
+    <p class="hello">✧ WELCOME TO MY WORLD ✧</p>
+    <h1>Привіт! Я<br><span>Анастасія</span></h1>
+    <h3>Стешенко Анастасія Романівна</h3>
+    <p class="description">Учениця 11-Д класу. Люблю музику, танці, гімнастику та відкривати для себе щось нове. Тут трохи більше про мене та мої захоплення.</p>
+    <a href="#about" class="button">Дізнатися більше ↗</a>
+  </div>
+  <div class="hero-art" aria-label="Декоративна літера А">
+    <div class="circle"><span>♡</span><div class="initials">A</div></div>
+    <div class="floating f1">✿</div><div class="floating f2">♫</div><div class="floating f3">✧</div>
+    <p class="art-caption">DREAM • DANCE • ENJOY</p>
+  </div>
+</section>
+<section id="about" class="section">
+  <p class="small-title">A LITTLE ABOUT ME</p>
+  <h2>Мій маленький світ <span>♡</span></h2>
+  <p class="section-text">Я активна, творча та люблю проводити час із користю. Мої захоплення допомагають мені розвиватися, надихатися та виражати себе.</p>
+  <div class="cards">
+    <article class="card"><div class="emoji">🎧</div><h3>Музика</h3><p>Люблю слухати музику, адже вона створює настрій і надихає кожного дня.</p></article>
+    <article class="card"><div class="emoji">💃</div><h3>Танці</h3><p>Танці — це моя енергія, емоції та можливість виражати себе через рух.</p></article>
+    <article class="card"><div class="emoji">🤸‍♀️</div><h3>Гімнастика</h3><p>Гімнастика допомагає мені розвивати координацію та наполегливість.</p></article>
+  </div>
+</section>
+<section class="section learning">
+  <p class="small-title">MY LEARNING SPACE</p>
+  <h2>Мої улюблені <span>сайти</span></h2>
+  <p class="section-text">Три ресурси, які допомагають мені навчатися, знаходити інформацію та розвиватися.</p>
+  <div class="sites">
+    <a href="https://www.duolingo.com/" target="_blank" rel="noopener noreferrer" class="site"><span class="site-icon">🦉</span><div><h3>Duolingo</h3><p>Вивчення іноземних мов</p></div><span class="arrow">↗</span></a>
+    <a href="https://www.wikipedia.org/" target="_blank" rel="noopener noreferrer" class="site"><span class="site-icon">🌍</span><div><h3>Wikipedia</h3><p>Енциклопедія знань та інформації</p></div><span class="arrow">↗</span></a>
+    <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" class="site"><span class="site-icon">✳</span><div><h3>ChatGPT</h3><p>ШІ для навчання, ідей та творчості</p></div><span class="arrow">↗</span></a>
+  </div>
+</section>
+<section class="quote">
+  <span>“</span>
+  <h2>Be yourself. Create your own story.</h2>
+  <p>Кожен день — це нова можливість стати кращою версією себе.</p>
+</section>
+</main>
+<footer>
+  <div class="logo">A.S. ✦</div>
+  <p>Стешенко Анастасія Романівна · 11-Д клас</p>
+  <p class="copyright">© 2026 MY PERSONAL WEBSITE · MADE WITH ♡</p>
+</footer>
+</div>
+<script>
+const dayBtn = document.getElementById('dayBtn');
+const nightBtn = document.getElementById('nightBtn');
+
+function setTheme(isNight) {
+  document.body.classList.toggle('night', isNight);
+  dayBtn.classList.toggle('active', !isNight);
+  nightBtn.classList.toggle('active', isNight);
+  dayBtn.setAttribute('aria-pressed', String(!isNight));
+  nightBtn.setAttribute('aria-pressed', String(isNight));
+}
+
+dayBtn.addEventListener('click', () => setTheme(false));
+nightBtn.addEventListener('click', () => setTheme(true));
+</script>
+</body>
+</html>
